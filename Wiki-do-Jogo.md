@@ -115,6 +115,8 @@ ________________________________________
 
 *	**Diego de Freitas:** Responsável pela programação do jogo e design, cuidando da interface e dos elementos visuais que compõem os cenários e as peças de construção.
 
+*	**Nicolas Gouveia:** Responsável pelos testes para encontrar bugs e nas físicas no jogo, permitindo que o jogo possa ser lançado com o mínimo de bugs possíveis para os jogadores.
+
 ________________________________________
 ## **12. A Competição**
 

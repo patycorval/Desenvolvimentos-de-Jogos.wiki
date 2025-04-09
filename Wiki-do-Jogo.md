@@ -59,9 +59,9 @@ ________________________________________
 
 ## **8. Data de Lançamento**
 
-**Lançamento Estimado:** Final do segundo semestre de 2025
+**Lançamento Estimado:** Final do segundo bimestre de 2025
 
-O cronograma é planejado realisticamente, levando em conta o desenvolvimento de um jogo com escopo contido e com a equipe de três pessoas.
+O cronograma é planejado realisticamente, levando em conta o desenvolvimento de um jogo com escopo contido e com a equipe de quatro pessoas.
 
 ________________________________________
 
@@ -178,29 +178,29 @@ ________________________________________
 
 > *	Fase de Planejamento (Até 9/4/25):
 
-> *	Definição completa do conceito e documentação do jogo.
+>           Definição completa do conceito e documentação do jogo.
 
-> *	Planejamento das mecânicas e definição das peças e obstáculos.
+>           Planejamento das mecânicas e definição das peças e obstáculos.
 
 > *	Desenvolvimento Inicial (Início do segundo bimestre de 2025):
 
-> *	Criação do sistema de montagem e interface do usuário.
+>           Criação do sistema de montagem e interface do usuário.
 
-> *	Implementação da física básica e dos primeiros cenários de teste.
+>           Implementação da física básica e dos primeiros cenários de teste.
 
 > *	Desenvolvimento Intermediário (Durante o segundo bimestre de 2025):
 
-> *	Adição de novos componentes e variações de cenários.
+>           Adição de novos componentes e variações de cenários.
 
-> *	Testes internos e refinamento das mecânicas.
+>           Testes internos e refinamento das mecânicas.
 
 > *	Fase de Testes e Ajustes (Final do segundo bimestre de 2025):
 
-> *	Testes de usabilidade e ajustes baseados em feedback da equipe.
+>           Testes de usabilidade e ajustes baseados em feedback da equipe.
 
-> *	Polimento final da interface, correção de bugs e otimizações.
+>           Polimento final da interface, correção de bugs e otimizações.
 
 > *	Lançamento (Final do primeiro semestre de 2025):
 
-> *	Preparação para lançamento offline para PC.
+>           Preparação para lançamento offline para PC.
 
